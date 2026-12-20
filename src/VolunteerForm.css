@@ -1,0 +1,265 @@
+
+/* =========================================
+   BLANKETRUN - VOLUNTEER FORM
+========================================= */
+
+.volunteer-section {
+  width: 100%;
+  color: #352642;
+}
+
+.volunteer-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.volunteer-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.volunteer-heading > span {
+  display: inline-block;
+  color: #9560c4;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.volunteer-heading h2 {
+  color: #352642;
+  font-size: 29px;
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.volunteer-heading p {
+  color: #82748e;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================================
+   VOLUNTEER REGISTRATION FORM
+========================================= */
+
+.volunteer-form {
+  width: 100%;
+  max-width: 620px;
+  margin: 28px auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+}
+
+/* FORM LABELS */
+
+.volunteer-form label {
+  display: block;
+  color: #44344f;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 13px;
+  margin-bottom: 3px;
+}
+
+/* INPUTS AND DROPDOWNS */
+
+.volunteer-form input:not([type="checkbox"]):not([type="radio"]),
+.volunteer-form select,
+.volunteer-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #e5ddec;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #352642;
+  font-size: 14px;
+  font-weight: 400;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.volunteer-form input::placeholder {
+  color: #aaa0b2;
+}
+
+.volunteer-form input:focus,
+.volunteer-form select:focus,
+.volunteer-form textarea:focus {
+  border-color: #9560c4;
+  box-shadow: 0 0 0 3px rgba(149, 96, 196, 0.12);
+}
+
+.volunteer-form select {
+  cursor: pointer;
+}
+
+.volunteer-form input:disabled,
+.volunteer-form select:disabled {
+  background: #f5f2f8;
+  cursor: not-allowed;
+}
+
+/* SUBMIT BUTTON */
+
+.volunteer-form > button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(
+    110deg,
+    #684286,
+    #9560c4
+  );
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 7px 18px rgba(104, 66, 134, 0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.volunteer-form > button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 23px rgba(104, 66, 134, 0.24);
+}
+
+.volunteer-form > button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* FORM NOTE */
+
+.volunteer-note {
+  color: #93869e;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 16px 0 0;
+}
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.volunteer-task-error {
+  padding: 12px 15px;
+  background: #fff0f0;
+  color: #b42318;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   REGISTRATION SUCCESS
+========================================= */
+
+.volunteer-success {
+  max-width: 620px;
+  margin: 25px auto 0;
+  padding: 32px 25px;
+  background: #f8f4fc;
+  border: 1px solid #e9ddf3;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.volunteer-success h2 {
+  color: #56366f;
+  font-size: 23px;
+  margin: 0 0 14px;
+}
+
+.volunteer-success p {
+  color: #796b86;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.volunteer-success button {
+  margin-top: 15px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #754b96;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.volunteer-success button:hover {
+  background: #593575;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.volunteer-form input:focus-visible,
+.volunteer-form select:focus-visible,
+.volunteer-form button:focus-visible {
+  outline: 2px solid #9560c4;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+  .volunteer-container {
+    padding: 0;
+  }
+
+  .volunteer-heading {
+    margin-bottom: 22px;
+  }
+
+  .volunteer-heading h2 {
+    font-size: 24px;
+  }
+
+  .volunteer-heading p {
+    font-size: 13px;
+  }
+
+  .volunteer-form {
+    margin-top: 20px;
+  }
+
+  .volunteer-form label {
+    font-size: 12px;
+  }
+
+  .volunteer-form input:not([type="checkbox"]):not([type="radio"]),
+  .volunteer-form select,
+  .volunteer-form textarea {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .volunteer-form > button {
+    padding: 14px;
+  }
+
+  .volunteer-success {
+    padding: 25px 18px;
+  }
+}

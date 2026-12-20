@@ -1,0 +1,293 @@
+
+/* =========================================
+   BLANKETRUN - VOLUNTEER TASK DASHBOARD
+========================================= */
+
+.volunteer-dashboard {
+  width: 100%;
+}
+
+.volunteer-dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 28px 0 35px;
+}
+
+.volunteer-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 23px 12px;
+  background: #f8f5fc;
+  border: 1px solid #eee5f6;
+  border-radius: 17px;
+}
+
+.volunteer-stat span {
+  font-size: 25px;
+}
+
+.volunteer-stat strong {
+  color: #674187;
+  font-size: 29px;
+  font-weight: 800;
+}
+
+.volunteer-stat small {
+  color: #766783;
+  font-size: 12px;
+  text-align: center;
+}
+
+.volunteer-task-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.volunteer-task-header h3 {
+  margin: 0 0 5px;
+  color: #332341;
+  font-size: 22px;
+}
+
+.volunteer-task-header p {
+  margin: 0;
+  color: #887995;
+  font-size: 13px;
+}
+
+.volunteer-refresh {
+  padding: 10px 17px;
+  border: 1px solid #e6d9f0;
+  border-radius: 25px;
+  background: #f8f3fc;
+  color: #68438a;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.volunteer-refresh:hover {
+  background: #efe5f8;
+}
+
+.volunteer-task-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.volunteer-task-card {
+  min-width: 0;
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #ece3f2;
+  border-radius: 18px;
+  box-shadow: 0 7px 22px rgba(65, 42, 80, 0.045);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.volunteer-task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(65, 42, 80, 0.09);
+}
+
+.volunteer-task-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.volunteer-task-label {
+  color: #9872b1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.volunteer-task-top h4 {
+  margin: 8px 0 0;
+  color: #352642;
+  font-size: 16px;
+}
+
+.volunteer-task-status {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #f2eef6;
+  color: #76598c;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.status-available {
+  background: #e9f7ee;
+  color: #247344;
+}
+
+.status-claimed {
+  background: #fff4dd;
+  color: #95630b;
+}
+
+.status-picked-up {
+  background: #e8f2ff;
+  color: #285f9d;
+}
+
+.status-delivered {
+  background: #eee8fa;
+  color: #69439a;
+}
+
+.volunteer-task-id {
+  margin: 14px 0 0;
+  color: #897d91;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.volunteer-task-actions {
+  margin-top: 20px;
+}
+
+.volunteer-task-actions button {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #684286, #9165af);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.volunteer-task-actions button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(104, 66, 134, 0.22);
+}
+
+.volunteer-task-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.volunteer-completed {
+  display: block;
+  padding: 11px;
+  background: #f1ecf8;
+  border-radius: 10px;
+  color: #69439a;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.volunteer-empty {
+  padding: 35px 20px;
+  background: #faf8fc;
+  border: 1px dashed #d9cbe6;
+  border-radius: 17px;
+  color: #81718e;
+  text-align: center;
+}
+
+.volunteer-empty > span {
+  font-size: 35px;
+}
+
+.volunteer-empty h3 {
+  color: #513764;
+  margin: 12px 0 7px;
+}
+
+.volunteer-empty p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.volunteer-task-success,
+.volunteer-task-error {
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin: 15px 0;
+}
+
+.volunteer-task-success {
+  background: #eaf7ee;
+  color: #247344;
+}
+
+.volunteer-task-error {
+  background: #fff0f0;
+  color: #b42318;
+}
+
+.volunteer-register-another {
+  display: block;
+  margin: 27px auto 0;
+  padding: 10px 18px;
+  border: 1px solid #e2d5ed;
+  border-radius: 25px;
+  background: #ffffff;
+  color: #684286;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.volunteer-register-another:hover {
+  background: #f6f0fb;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .volunteer-dashboard-stats {
+    gap: 8px;
+  }
+
+  .volunteer-stat {
+    padding: 17px 7px;
+  }
+
+  .volunteer-stat strong {
+    font-size: 23px;
+  }
+
+  .volunteer-stat small {
+    font-size: 10px;
+  }
+
+  .volunteer-task-list {
+    grid-template-columns: 1fr;
+  }
+
+  .volunteer-task-header {
+    align-items: flex-start;
+  }
+
+  .volunteer-task-header h3 {
+    font-size: 19px;
+  }
+
+  .volunteer-refresh {
+    padding: 9px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .volunteer-task-card,
+  .volunteer-task-actions button {
+    transition: none;
+  }
+}

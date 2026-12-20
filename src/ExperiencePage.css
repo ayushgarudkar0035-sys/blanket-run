@@ -1,0 +1,485 @@
+
+/* =========================================
+   BLANKETRUN - GLOBAL FONT
+   INTER THROUGHOUT THE APPLICATION
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*,
+*::before,
+*::after {
+  font-family: 'Inter', sans-serif !important;
+}
+
+
+/* =========================================
+   BLANKETRUN - DEDICATED EXPERIENCE PAGES
+========================================= */
+
+.experience-page {
+  min-height: 100vh;
+  background: #f8f6fc;
+  color: #292238;
+  animation: experienceFadeIn 0.35s ease both;
+}
+
+@keyframes experienceFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TOP NAVIGATION */
+
+.experience-header {
+  width: 100%;
+  min-height: 78px;
+  padding: 14px 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #eee8f5;
+  position: relative;
+  z-index: 5;
+}
+
+.experience-back {
+  justify-self: start;
+  border: 1px solid #e8ddf2;
+  background: #ffffff;
+  color: #5e397e;
+  border-radius: 30px;
+  padding: 11px 17px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.experience-back span {
+  margin-right: 7px;
+  font-size: 17px;
+}
+
+.experience-back:hover {
+  background: #f3eafa;
+  transform: translateX(-3px);
+}
+
+.experience-logo {
+  justify-self: center;
+  color: #30213f;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  white-space: nowrap;
+}
+
+.experience-logo > span:last-child {
+  color: #9560c4;
+}
+
+.experience-logo-icon {
+  color: #9560c4;
+  margin-right: 7px;
+}
+
+.experience-header-label {
+  justify-self: end;
+  color: #9275a9;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+/* MAIN CONTENT */
+
+.experience-main {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+  padding: 42px 0 55px;
+}
+
+/* PURPLE INTRODUCTION BANNER */
+
+.experience-banner {
+  position: relative;
+  overflow: hidden;
+  min-height: 285px;
+  padding: 42px 55px;
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr;
+  align-items: center;
+  gap: 30px;
+  color: #ffffff;
+  background: linear-gradient(
+    120deg,
+    #39234f 0%,
+    #684286 55%,
+    #9870b7 100%
+  );
+  border-radius: 27px;
+  box-shadow: 0 15px 40px rgba(71, 39, 95, 0.14);
+}
+
+.experience-banner::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  right: -100px;
+  top: -170px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+}
+
+.experience-banner::after {
+  content: "";
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  right: 40px;
+  bottom: -190px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+}
+
+.experience-banner-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 660px;
+}
+
+.experience-eyebrow {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #e8d8fa;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.experience-banner h1 {
+  max-width: 620px;
+  margin: 0 0 15px;
+  color: #ffffff;
+  font-size: clamp(29px, 4vw, 43px);
+  line-height: 1.15;
+  letter-spacing: -1.3px;
+}
+
+.experience-banner-copy > p {
+  max-width: 580px;
+  margin: 0;
+  color: #eee5f5;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.experience-promise {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 23px;
+  color: #f4eafd;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.experience-promise span {
+  font-size: 19px;
+}
+
+/* BANNER ILLUSTRATION */
+
+.experience-banner-art {
+  position: relative;
+  z-index: 2;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.experience-art-circle {
+  width: 165px;
+  height: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 83px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 50%;
+  box-shadow: 0 10px 40px rgba(33, 14, 49, 0.15);
+  animation: experienceFloat 4s ease-in-out infinite;
+}
+
+@keyframes experienceFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.experience-art-spark {
+  position: absolute;
+  color: #f2dfff;
+  font-size: 28px;
+}
+
+.spark-one {
+  top: 5px;
+  right: 27px;
+}
+
+.spark-two {
+  bottom: 13px;
+  left: 18px;
+  font-size: 35px;
+}
+
+.spark-three {
+  top: 38px;
+  left: 10px;
+  font-size: 19px;
+}
+
+/* FORM AREA */
+
+.experience-form-wrap {
+  position: relative;
+  margin-top: 28px;
+  padding: 34px;
+  background: #ffffff;
+  border: 1px solid #eee8f4;
+  border-radius: 25px;
+  box-shadow: 0 12px 38px rgba(57, 35, 79, 0.055);
+}
+
+/* KEEP EXISTING FORM COMPONENTS INSIDE THE NEW PAGE */
+
+.experience-form-wrap > .request-section,
+.experience-form-wrap > .volunteer-section,
+.experience-form-wrap > .host-shelter-section,
+.experience-form-wrap > .donation-section {
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.experience-form-wrap .request-container,
+.experience-form-wrap .volunteer-container,
+.experience-form-wrap .host-shelter-container,
+.experience-form-wrap .donation-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* FORM HEADINGS */
+
+.experience-form-wrap .request-heading,
+.experience-form-wrap .volunteer-heading,
+.experience-form-wrap .host-shelter-heading {
+  margin-bottom: 25px;
+}
+
+/* FORM FIELDS */
+
+.experience-form-wrap input:not([type="checkbox"]):not([type="radio"]),
+.experience-form-wrap select,
+.experience-form-wrap textarea {
+  max-width: 100%;
+  border-radius: 11px;
+  border: 1px solid #e5ddec;
+}
+
+.experience-form-wrap input:focus,
+.experience-form-wrap select:focus,
+.experience-form-wrap textarea:focus {
+  outline: none;
+  border-color: #9560c4;
+  box-shadow: 0 0 0 3px rgba(149, 96, 196, 0.12);
+}
+
+/* BOTTOM MESSAGE */
+
+.experience-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 27px;
+  color: #806b91;
+  font-size: 13px;
+  text-align: center;
+}
+
+.experience-bottom span {
+  font-size: 17px;
+}
+
+.experience-footer {
+  padding: 22px 15px;
+  color: #988ba3;
+  background: #ffffff;
+  border-top: 1px solid #eee8f5;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* FULL-CARD INTERACTION */
+
+.story-card-clickable {
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.story-card-clickable:hover {
+  transform: translateY(-6px);
+}
+
+.story-card-clickable:focus-visible {
+  outline: 3px solid #9560c4;
+  outline-offset: 4px;
+}
+
+.story-card-clickable .story-action {
+  display: inline-block;
+  cursor: pointer;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .experience-header {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .experience-logo {
+    justify-self: end;
+  }
+
+  .experience-header-label {
+    display: none;
+  }
+
+  .experience-banner {
+    padding: 35px;
+  }
+
+  .experience-art-circle {
+    width: 135px;
+    height: 135px;
+    font-size: 68px;
+  }
+
+  .experience-form-wrap {
+    padding: 27px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .experience-header {
+    min-height: 68px;
+    padding: 12px 4%;
+    gap: 10px;
+  }
+
+  .experience-back {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .experience-logo {
+    font-size: 19px;
+  }
+
+  .experience-main {
+    width: 92%;
+    padding: 23px 0 35px;
+  }
+
+  .experience-banner {
+    min-height: auto;
+    padding: 27px 23px;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    border-radius: 20px;
+  }
+
+  .experience-eyebrow {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .experience-banner h1 {
+    font-size: 29px;
+    letter-spacing: -0.7px;
+  }
+
+  .experience-banner-copy > p {
+    font-size: 13px;
+  }
+
+  .experience-banner-art {
+    min-height: 105px;
+  }
+
+  .experience-art-circle {
+    width: 95px;
+    height: 95px;
+    font-size: 49px;
+  }
+
+  .experience-form-wrap {
+    margin-top: 17px;
+    padding: 19px 15px;
+    border-radius: 19px;
+  }
+
+  .experience-bottom {
+    padding: 0 10px;
+    font-size: 11px;
+  }
+
+  .experience-footer {
+    padding: 18px 12px;
+    font-size: 10px;
+    line-height: 1.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .experience-page,
+  .experience-art-circle {
+    animation: none;
+  }
+
+  .experience-back,
+  .story-card-clickable {
+    transition: none;
+  }
+}
